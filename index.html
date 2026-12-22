@@ -166,7 +166,7 @@ footer p{margin:6px 0}
 </section>
 
 <footer>
-<p>Calificaciones tomadas de la página oficial de cada curso el 12 de diciembre de 2026. Al tocar un curso se abre esa página, donde ves temario, precio y garantía antes de comprar.</p>
+<p>Calificaciones tomadas de la página oficial de cada curso el 12 y el 22 de diciembre de 2026. Al tocar un curso se abre esa página, donde ves temario, precio y garantía antes de comprar.</p>
 <p>Algunos enlaces son de afiliado: si compras, recibo una comisión sin costo extra para ti.</p>
 <p>© BIMconIA</p>
 </footer>
@@ -179,6 +179,7 @@ const C={
  rvt:["RVT","linear-gradient(135deg,#7cb6ff,#3a6bff)"],
  ia:["IA","linear-gradient(135deg,#b5f5ff,#5ee7ff)"],
  skp:["SKP","linear-gradient(135deg,#ffd36e,#ff8a3c)"],
+ topo:["TOP","linear-gradient(135deg,#c6ff7a,#4ccf6a)"],
  $:["$","linear-gradient(135deg,#9dffc8,#3dd68c)"]
 };
 const courses=[
@@ -192,12 +193,16 @@ const courses=[
  {id:"cadia",cat:"AutoCAD",ic:"cad",t:"AutoCAD + IA PRO",by:"Learning 0nline",d:"AutoCAD con herramientas de inteligencia artificial para planos, presupuestos y renders",m:["AutoCAD","IA"],code:"D108960444E?dp=1",k:"autocad ia inteligencia artificial planos automatizar render"},
  {id:"sketchup",cat:"SketchUp",ic:"skp",t:"SketchUp Pro + IA",by:"Learning 0nline",d:"Modelado arquitectónico en SketchUp con apoyo de inteligencia artificial",m:["Modelado 3D","IA"],code:"E108960447V?dp=1",k:"sketchup modelado 3d arquitectura ia render"},
  {id:"revitia",cat:"Revit",ic:"rvt",t:"Revit Arquitectura + BIM + IA",by:"Learning 0nline",d:"Modelado, familias y documentación en Revit, con automatización usando IA",m:["BIM","IA"],code:"R108960451E?dp=1",k:"revit bim ia familias documentacion automatizacion pyrevit"},
+ {id:"cadeco",cat:"AutoCAD",ic:"cad",t:"AutoCAD desde cero (opción económica)",by:"MasterClasses.La",d:"Curso corto para aprender AutoCAD desde lo básico, a menor precio",m:["Desde cero","Económico"],r:[4.3,3],code:"N109136723A?dp=1",k:"autocad basico principiante barato economico planos"},
+ {id:"topo",cat:"Topografía",ic:"topo",t:"Topografía aplicada a líneas de transmisión",by:"Pedro Alarcon y Cia",d:"Levantamiento y trazado topográfico para proyectos de líneas eléctricas",m:["Topografía","Electricidad"],r:[4.3,26],code:"A109136732H?dp=1",k:"topografia lineas transmision electrica levantamiento trazado"},
  {id:"presu",cat:"Presupuesto",ic:"$",t:"Presupuesto de construcción",by:"Abimael Guirado",d:"Calcula los costos de una vivienda de dos niveles",m:["Costos","Obra"],code:"I108928769R",k:"presupuesto costos obra vivienda apu cantidades"}
 ];
-const cats=["Todos","AutoCAD","Civil 3D","Revit","SketchUp","IA","Presupuesto"];
+const cats=["Todos","AutoCAD","Civil 3D","Topografía","Revit","SketchUp","IA","Presupuesto"];
 const steps=[
  ["Empiezo desde cero y quiero hacer planos","autocad"],
+ ["Quiero aprender AutoCAD gastando poco","cadeco"],
  ["Trabajo en vías, topografía o urbanismo","civil"],
+ ["Hago topografía para líneas eléctricas","topo"],
  ["Quiero modelar edificios en BIM","revit"],
  ["Quiero presentar renders sin esperar horas","fast"],
  ["Quiero usar IA en mi día a día","iapro"],
