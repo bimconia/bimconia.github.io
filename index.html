@@ -4,7 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>BIMconIA cursos</title>
-<meta name="claude:search" content="Página de enlaces de BIMconIA con los cursos recomendados de AutoCAD, Civil 3D, Revit, BIM, presupuesto de obra e inteligencia artificial para arquitectura e ingeniería. Se filtran por tema con botones y un buscador, y cada curso tiene un botón que abre su página. Estilo tecnológico oscuro con rejilla de neón azul, acentos naranjas y logo de cubo de cristal con cerebro. Tipo enlace en la bio o link in bio.">
+<meta name="description" content="Cursos recomendados de AutoCAD, Civil 3D, Revit e IA para arquitectos e ingenieros, con trucos gratis y un PDF de 50 atajos de AutoCAD.">
+<meta property="og:title" content="BIMconIA: cursos de AutoCAD, Civil 3D, Revit e IA">
+<meta property="og:description" content="Los cursos que recomiendo para arquitectos e ingenieros, más trucos gratis.">
+<meta property="og:image" content="https://bimconia.github.io/logo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -53,6 +56,8 @@ header p{margin:0 auto;color:var(--soft);max-width:42ch}
 .go{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--orange);color:#1a0a00;font-weight:700;box-shadow:0 0 16px rgba(255,122,26,.45)}
 .top{border-color:rgba(255,122,26,.7);background:linear-gradient(135deg,rgba(255,122,26,.14),var(--card) 55%)}
 .badge{position:absolute;top:0;right:0;background:var(--orange);color:#1a0a00;font-size:13px;font-weight:600;padding:3px 10px;border-bottom-left-radius:10px}
+.more{width:100%;font:600 15px Inter,sans-serif;color:var(--cyan);background:transparent;border:1px dashed var(--line);border-radius:18px;min-height:52px;cursor:pointer}
+.more:hover,.more:focus-visible{border-color:var(--cyan);outline:none}
 .empty{color:var(--soft);text-align:center;padding:20px}
 .guide{margin-top:30px}
 .guide h2{font:500 21px/1.2 "Space Grotesk",sans-serif;margin:0 0 12px}
@@ -102,7 +107,7 @@ footer p{margin:6px 0}
 <div class="ring"><img src="logo.webp" alt="Logo de BIMconIA"></div>
 <h1>BIMconIA</h1>
 <div class="tag">AutoCAD · Civil 3D · Revit · IA</div>
-<p>Trucos de software para arquitectos e ingenieros. Estos son los cursos que recomiendo, ordenados por tema.</p>
+<p>Trucos de software para arquitectos e ingenieros. Empieza por uno de estos 3 cursos. Abajo puedes ver todos.</p>
 <nav class="soc" aria-label="Redes sociales">
 <a target="_blank" rel="noopener" href="https://www.instagram.com/bimconia/" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.7a5.1 5.1 0 100 10.2 5.1 5.1 0 000-10.2zm0 8.4a3.3 3.3 0 110-6.6 3.3 3.3 0 010 6.6zm5.3-9.8a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z"/></svg></a>
 <a target="_blank" rel="noopener" href="https://www.tiktok.com/@bimconia" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.6 2h-3.4v13.4a2.9 2.9 0 11-2-2.8V9.1a6.4 6.4 0 105.4 6.3V8.6a8 8 0 004.7 1.5V6.7a4.7 4.7 0 01-4.7-4.7z"/></svg></a>
@@ -177,9 +182,9 @@ const C={
  $:["$","linear-gradient(135deg,#9dffc8,#3dd68c)"]
 };
 const courses=[
- {id:"autocad",cat:"AutoCAD",ic:"cad",t:"AutoCAD desde cero",by:"Ward Arquitect",d:"Dibujo 2D y 3D paso a paso, con talleres de arquitectura, estructuras e instalaciones",m:["Desde cero","Certificado"],r:[5.0,10],code:"W108737046Q",top:1,k:"planos dibujo 2d 3d autocad principiante"},
- {id:"civil",cat:"Civil 3D",ic:"c3d",t:"Civil 3D de cero a experto",by:"Learning 0nline",d:"Topografía, superficies, alineamientos y diseño vial",m:["Topografía","Vías"],r:[4.5,2],code:"Y108737082L?dp=1",k:"civil topografia superficie carreteras vias puntos"},
- {id:"revit",cat:"Revit",ic:"rvt",t:"Modelar y presupuestar con Revit",by:"MasterClasses.La",d:"Modelado BIM de arquitectura avanzado y cantidades de obra",m:["BIM","Arquitectura"],code:"D108737068I?dp=1",k:"revit bim modelado arquitectura cantidades"},
+ {id:"autocad",cat:"AutoCAD",ic:"cad",t:"AutoCAD desde cero",by:"Ward Arquitect",d:"Dibujo 2D y 3D paso a paso, con talleres de arquitectura, estructuras e instalaciones",m:["Desde cero","Certificado"],r:[5.0,10],code:"W108737046Q",top:1,star:1,k:"planos dibujo 2d 3d autocad principiante"},
+ {id:"civil",cat:"Civil 3D",ic:"c3d",t:"Civil 3D de cero a experto",by:"Learning 0nline",d:"Topografía, superficies, alineamientos y diseño vial",m:["Topografía","Vías"],r:[4.5,2],code:"Y108737082L?dp=1",star:1,k:"civil topografia superficie carreteras vias puntos"},
+ {id:"revit",cat:"Revit",ic:"rvt",t:"Modelar y presupuestar con Revit",by:"MasterClasses.La",d:"Modelado BIM de arquitectura avanzado y cantidades de obra",m:["BIM","Arquitectura"],code:"D108737068I?dp=1",star:1,k:"revit bim modelado arquitectura cantidades"},
  {id:"render",cat:"Revit",ic:"rvt",t:"Revit BIM + render con IA",by:"Educación online",d:"Modela en Revit y presenta con render en la nube",m:["BIM","Render"],r:[5.0,1],code:"X108928791X",k:"revit render nube ia presentacion"},
  {id:"iapro",cat:"IA",ic:"ia",t:"IA PRO para diseño y construcción",by:"EcoDomox",d:"Herramientas de inteligencia artificial para diseñar espacios",m:["IA","Diseño"],code:"V108928842J",k:"ia inteligencia artificial diseño construccion chatgpt"},
  {id:"iaarq",cat:"IA",ic:"ia",t:"IA aplicada a la arquitectura",by:"Capacitaciones Ingeniería",d:"Ideas, imágenes y flujo de trabajo con IA en proyectos",m:["IA","Imágenes"],code:"H108928759C",k:"ia arquitectura imagenes ideas"},
@@ -198,20 +203,23 @@ const steps=[
  ["Quiero usar IA en mi día a día","iapro"],
  ["Necesito calcular el costo de una obra","presu"]
 ];
-let cat="Todos";
+let cat="Todos",all=false;
 const list=document.getElementById('list'),q=document.getElementById('q'),chips=document.getElementById('chips');
 const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 function card(c){const[i,g]=C[c.ic];return '<a class="c'+(c.top?' top':'')+'" id="c-'+c.id+'" href="https://go.hotmart.com/'+c.code+'" target="_blank" rel="noopener">'+(c.top?'<span class="badge">Mejor valorado</span>':'')+'<span class="ic" style="background:'+g+'">'+i+'</span><span><b>'+c.t+'</b><small>'+c.d+'</small><small class="by">'+(c.r?'<em>★ '+c.r[0].toFixed(1)+'</em> · '+c.r[1]+(c.r[1]>1?' evaluaciones':' evaluación')+' · ':'')+'por '+c.by+'</small><span class="meta">'+c.m.map(x=>'<span>'+x+'</span>').join('')+'</span></span><span class="go" aria-hidden="true">→</span></a>'}
 function render(){
  const s=norm(q.value.trim());
- const r=courses.filter(c=>(cat==="Todos"||c.cat===cat)&&(!s||norm(c.t+' '+c.d+' '+c.k+' '+c.cat).includes(s)));
- list.innerHTML=r.length?r.map(card).join(''):'<p class="empty">No encontré cursos con esa palabra. Prueba con "Revit" o "render".</p>';
+ let r=courses.filter(c=>(cat==="Todos"||c.cat===cat)&&(!s||norm(c.t+' '+c.d+' '+c.k+' '+c.cat).includes(s)));
+ const short=cat==="Todos"&&!s&&!all;
+ if(short)r=r.filter(c=>c.star);
+ list.innerHTML=(r.length?r.map(card).join(''):'<p class="empty">No encontré cursos con esa palabra. Prueba con "Revit" o "render".</p>')+(short?'<button type="button" class="more" id="more">Ver los '+courses.length+' cursos</button>':'');
  chips.innerHTML=cats.map(x=>'<button type="button" aria-pressed="'+(x===cat)+'">'+x+'</button>').join('');
 }
+list.addEventListener('click',e=>{if(e.target.id==='more'){all=true;render()}});
 chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.textContent;render()});
 q.addEventListener('input',render);
 document.getElementById('steps').innerHTML=steps.map(([t,id])=>'<div class="step"><span>'+t+'</span><button type="button" data-id="'+id+'">Ver curso</button></div>').join('');
-document.getElementById('steps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat="Todos";q.value="";render();const el=document.getElementById('c-'+b.dataset.id);el.scrollIntoView({behavior:'smooth',block:'center'});el.focus({preventScroll:true})});
+document.getElementById('steps').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat="Todos";q.value="";all=true;render();const el=document.getElementById('c-'+b.dataset.id);el.scrollIntoView({behavior:'smooth',block:'center'});el.focus({preventScroll:true})});
 const reel=document.getElementById('reel');
 reel.addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;const v=f.querySelector('video');
  reel.querySelectorAll('figure').forEach(o=>{if(o!==f){o.classList.remove('on');o.querySelector('video').pause()}});
